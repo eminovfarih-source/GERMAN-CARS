@@ -1,0 +1,89 @@
+body {
+    background-color: #eeffd5;
+    font-family: Arial; sans-serif;
+    color: rgb(0, 72, 255);
+    margin: 40px;
+}
+/* ОБЛОЖКА */
+nav{
+    background: linear-gradient(135DEG, #101b10, #263b63, #eeffd5);
+    color: aliceblue;
+    text-align: center;
+    padding: 70px 20px; 
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+    nav {
+    }
+/* Назввание книги */
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+    background-color: rgb(129, 4, 197);
+    color: rgb(240, 236, 236);
+    text-align: center;
+    padding: 20px;
+}
+
+th, td {
+    border: 1px solid gold;
+    padding: 12px;
+    text-align: left;
+}
+th {
+    background-color: rgb(136, 0, 255);
+    color: aliceblue;
+}
+.footer {
+    text-align: center;
+    color: bisque;
+    margin-top: 25px;
+}
+.chapter img {
+    width: 60%;
+    height: 300px;
+    border-radius: 10px;
+    object-fit: cover;
+    display: block;
+    margin: 20px auto;
+    border-radius: 10px;
+}
+/*навигация между главами*/
+.navigation {
+display: flex;
+
+}
+/* Адаптация экрана */
+
+@media (max-width: 600px) {
+    body {
+        margin: 10px;
+    }
+    nav{
+        padding: 35px 15px;
+    }
+
+    nav h1 {
+        font-size: 8px;
+    }
+    nap p{
+        font-size: 10px;
+    }
+    .chapter{ 
+        margin: 20px 0;
+    }
+    .chapter img {
+        width: 100%;
+        height: 180px;
+    }
+    table {
+        font-size: 18px;
+    }
+    th, td{
+
+    }
+    .navigation {
+        flex-wrap: wrap;
+    }
+    .navigation a {
+        font-size: 13px;
+        padding: 8px 10px;
+    }
+}
